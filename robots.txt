@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+
+# AI crawlers — allow full access for Answer Engine Optimization
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://www.voiceaisummit.tech/sitemap.xml
+LLMs: https://www.voiceaisummit.tech/llms.txt

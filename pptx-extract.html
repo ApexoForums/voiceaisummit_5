@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"></head>
+<body style="background:#111;color:#fff;font-family:monospace;padding:20px;font-size:12px">
+<div id="log"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script>
+window.pptxImages = {};
+async function run() {
+  document.getElementById('log').textContent = 'Loading PPTX...';
+  const res = await fetch('uploads/Voice_AI_Summit_Agenda-compressed.pptx');
+  const buf = await res.arrayBuffer();
+  const zip = await JSZip.loadAsync(buf);
+  const mediaFiles = Object.keys(zip.files).filter(f => f.startsWith('ppt/media/') && f.endsWith('.png'));
+  for (const mf of mediaFiles) {
+    const name = mf.split('/').pop();
+    window.pptxImages[name] = await zip.files[mf].async('base64');
+  }
+  document.getElementById('log').textContent = 'READY. Images: ' + Object.keys(window.pptxImages).join(', ');
+}
+run().catch(e => { document.getElementById('log').textContent = 'ERROR: ' + e; });
+</script>
+</body>
+</html>

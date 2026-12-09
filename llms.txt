@@ -1,0 +1,97 @@
+# Voice AI Summit 2026 — Apexo Forums
+
+> India's premier CXO enterprise Voice AI Summit and Excellence Awards, 10 December 2026, The Leela Palace, Bengaluru. Organised by Apexo Forums.
+
+## About This Event
+
+Voice AI Summit 2026 is a full-day, invite-only enterprise summit focused on the deployment, scaling, and future of Voice AI and conversational AI across Indian enterprise. The event brings together senior CXOs, CDOs, CIOs, and CTOs from BFSI, healthcare, retail, fintech, e-commerce, and government sectors.
+
+**Date:** 10 December 2026, 08:00 AM – 06:00 PM IST  
+**Venue:** The Leela Palace, Old Airport Road, Bengaluru, Karnataka 560001, India  
+**Organiser:** Apexo Forums (https://www.apexoac.com)  
+**Conversational AI Partner:** Helo.ai by Vivaconnect
+
+## Programme
+
+- 2 Keynotes (The State of Voice AI in Indian Enterprise; Voice AI as a Business Strategy)
+- 4 Panel Discussions (Scaling Voice AI; Voice AI for CX; Voice AI in Operations; Future of Voice AI)
+- 1 CIO & CDO Fireside Chat (Deploying Voice AI at Enterprise Scale)
+- 6 Sponsor Spotlights
+- Networking Lunch
+- India Enterprise Voice AI Excellence Awards (10 categories)
+
+## Keynote Speakers (5)
+
+| Name | Role | Organisation |
+|------|------|--------------|
+| Amit Kumar | Senior Enterprise Architect \| Industry Verticals | NVIDIA |
+| Mr. Srinivas Kancharla | Program Specialist | Office of the Principal Scientific Adviser to the Government of India |
+| Shaista Lodi | Director, Digital & AI | Philips |
+| Vikrama Dhiman | Head of Product Management | Ather Energy |
+| Kanchan Karkal | Chief Customer Experience Officer | RED Health |
+
+## Confirmed Speakers & Panelists (25)
+
+| Name | Role | Organisation |
+|------|------|--------------|
+| Vamsi Krishna Ithamraju | Chief Digital and Information Officer | TeamLease Services Limited |
+| Sunil Mishra | Chief Technology & Product Officer | Motilal Oswal Wealth Management |
+| Dhruv Rastogi | Chief AI Officer | Medi Assist |
+| Vijaypal Singh | Co-founder & CEO | Karta AI |
+| Prasoon Nigam | CTO & Co-founder | Stratbeans |
+| Sreevatsa D B | Vice President & Head of Team, Platform Intelligence Team | Samsung R&D Institute India - Bangalore (SRI-B) |
+| Adithi S | VP Product Head | Ex - Meta, Uber, Walmart |
+| Prashant Gadekar | Vice President of Growth | Helo.ai by VivaConnect |
+| Viraj Naik Bhatkar | Deputy VP – Digital Products \| Product Strategy \| Customer Experience | Kotak Bank |
+| Avijit Mohapatra | Senior Director & Business Leader | Flipkart & Shopsy |
+| Ashwin Gupta | General Manager & Lead – Agent Studio and Voice AI | Razorpay |
+| Manish Kumar Purwar | Global IT Head – Enterprise Applications (Sales & Service Tech) | GE Healthcare |
+| Dr. Venugopal Gandham | Global IT Director | Teleperformance |
+| Amit Singh | National Head – Contact Center Operations | Ujjivan Small Finance Bank |
+| Vaidyanathan V | Senior Advisor & Head of Technology | National E-Governance Services Limited |
+| Kireeti Kesavamurthy | Director, Enterprise Analytics – Data & AI | Visa |
+| Srinivas Chandrala | Director – Enterprise Application Engineering | GE Healthcare |
+| Deepak Chaubey | Director – Agentic AI | PayU |
+| Manish Shukla | Director AI & Agentic AI Platforms | NatWest Group |
+| Chintan Trivedi | Director – Service Delivery | IKEA |
+| Avishek Bagchi | Head of Model Risk, AI/ML, GenAI & Regulatory | HSBC |
+| Kaushik Deb | Head of AI Engineering | Piramal Finance |
+| Sriram V | Head MIS/CEO Office | Brickwork Ratings India Private Limited |
+| Rohan Kochhar | Head of Growth | Wispr Flow |
+| Puja Singh | Customer Experience Leader | NoBroker |
+
+## Awards – 10 Categories
+
+1. Best Voice AI Deployment — BFSI
+2. Best Voice AI Deployment — Retail & E-commerce
+3. Best Voice AI Deployment — Healthcare
+4. Best Voice AI for Customer Experience
+5. Best Voice AI for Operations
+6. Voice AI Innovator of the Year
+7. Enterprise Voice AI Leader of the Year
+8. Best Voice AI Technology Partner
+9. Voice AI Startup of the Year
+10. Voice AI Champion — CXO Award
+
+## Registration
+
+By invitation / application only. Submit at: https://voiceaisummit.tech#register  
+Contact: aastha@apexoac.com | WhatsApp +91 90211 17206
+
+## Partnership Tiers
+
+Title Partner (exclusive), Platinum Partner (1 slot), Gold Partner (4 slots), Awards Partner (exclusive), Business Development (2 slots), Lanyard Partner, Bag Partner, Exhibit Partner.
+
+## Key Topics Covered
+
+- Scaling Voice AI across Indian enterprise (BFSI, healthcare, retail, e-commerce)
+- Multilingual Voice AI: Hindi, Tamil, Telugu, Kannada, Bengali
+- Agentic Voice AI and Emotion AI
+- Voice AI for collections, HR automation, B2B sales
+- Deploying Voice AI with legacy CRM/ERP/contact-centre systems
+- ROI measurement and board-level Voice AI strategy
+- Security, data privacy and compliance in enterprise Voice AI
+
+## Full Page
+
+https://voiceaisummit.tech

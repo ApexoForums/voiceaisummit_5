@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"></head>
+<body style="background:#000;padding:0;margin:0">
+<div id="imgs"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script>
+async function run() {
+  const res = await fetch('uploads/Voice_AI_Summit_Agenda-compressed.pptx');
+  const zip = await JSZip.loadAsync(await res.arrayBuffer());
+  // Show only speaker grid slides 6, 7, 8
+  for (const name of ['image6.png','image7.png','image8.png']) {
+    const b64 = await zip.files['ppt/media/'+name].async('base64');
+    const img = document.createElement('img');
+    img.src = 'data:image/png;base64,'+b64;
+    img.style.cssText = 'width:100%;display:block';
+    document.getElementById('imgs').appendChild(img);
+  }
+  document.title = 'ready';
+}
+run();
+</script>
+</body>
+</html>
